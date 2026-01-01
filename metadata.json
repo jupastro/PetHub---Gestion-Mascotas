@@ -1,0 +1,7 @@
+{
+  "name": "Plataforma gestión Mascotas",
+  "description": "Una plataforma integral para la gestión, salud y bienestar de mascotas, ofreciendo perfiles detallados, seguimiento de salud, nutrición, actividad y prevención de riesgos geolocalizados, con soporte de IA.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
